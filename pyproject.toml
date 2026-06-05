@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "prisma-flow"
+version = "0.1.0"
+description = "Generate publication-ready PRISMA 2020 flow diagrams from the command line."
+authors = [{ name = "Abu Suraih" }]
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["prisma", "systematic-review", "meta-analysis", "EBM", "flow-diagram", "medicine"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Healthcare Industry",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+dependencies = [
+    "click>=8",
+]
+
+[project.optional-dependencies]
+png = ["cairosvg>=2.6"]
+
+[project.scripts]
+prisma-flow = "prisma_flow.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/your-username/prisma-flow"
+Issues   = "https://github.com/your-username/prisma-flow/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["prisma_flow*"]

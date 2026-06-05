@@ -1,0 +1,21 @@
+{
+  "databases_n": 5421,
+  "databases_duplicates": 1203,
+  "other_sources_n": 42,
+  "other_duplicates": 5,
+  "screened": 4260,
+  "excluded_screening": 3890,
+  "sought_retrieval": 370,
+  "not_retrieved": 14,
+  "assessed_eligibility": 356,
+  "included": 28,
+  "title": "PRISMA 2020 Flow Diagram",
+  "review_type": "Systematic Review and Meta-Analysis",
+  "exclusion_reasons": [
+    { "reason": "Wrong population",    "count": 145 },
+    { "reason": "Wrong intervention",  "count": 82  },
+    { "reason": "Wrong outcome",       "count": 56  },
+    { "reason": "Wrong study design",  "count": 28  },
+    { "reason": "Duplicate",           "count": 17  }
+  ]
+}
